@@ -1,9 +1,9 @@
 # Contact Us Page
 
-This is a static **Contact Us** page built using **React, Vite, and Tailwind CSS**. It provides users with multiple ways to reach out, including support chat, calls, and an email form. The page features a responsive and user-friendly design.
+This Contact Us page was built using React and Tailwind CSS, with a focus on simplicity and efficiency. It utilizes only useState for state management, ensuring a lightweight yet effective way to handle user input. When you submit data through the form, it instantly appears on the screen, providing a seamless user experience without the need for additional state management libraries.
 
 ## Features
-- **Contact Options**: Support chat, call, and email form.
+- **Simple State Management**: Uses useState to handle user input.
 - **Responsive Design**: Works across different screen sizes.
 - **Fast and Optimized**: Powered by **Vite** for rapid development and deployment.
 - **Modern UI**: Clean and interactive layout using **Tailwind CSS**.
